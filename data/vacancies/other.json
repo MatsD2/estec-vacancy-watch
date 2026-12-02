@@ -697,6 +697,30 @@
       "status": "active",
       "first_seen": "2026-10-31T17:58:23+01:00",
       "assessment": "Practical multidisciplinary systems engineering spanning requirements, hardware/software integration, spacecraft AIT and test equipment. Minimum 2 years relevant high-tech experience; accessible cross-domain transition, but role emphasizes electronics/telecom and is not an ESTEC on-site position. Salary not specified."
+    },
+    {
+      "title": "MAIT Lead Engineer",
+      "employer": "FSO Instruments",
+      "location": "Delft, Netherlands (collaboration with Almelo team)",
+      "posted": null,
+      "closing_date": null,
+      "url": "https://www.fso-instruments.nl/vacancy/mait-lead-engineer/",
+      "job_id": null,
+      "categories": [
+        "MAIT",
+        "AIT/AIV",
+        "verification",
+        "qualification",
+        "optical instrumentation",
+        "precision engineering",
+        "test engineering",
+        "technical lead"
+      ],
+      "fit_score": 7.5,
+      "priority": "high",
+      "status": "active",
+      "first_seen": "2026-12-02T17:55:19+01:00",
+      "assessment": "Strong multidisciplinary hardware, precision alignment, test setup and end-to-end engineering fit. Senior stretch: extensive high-reliability verification leadership and formal qualification experience are the main gaps. Listed on current official Delft careers page."
     }
   ]
 }
