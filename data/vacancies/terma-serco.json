@@ -109,6 +109,26 @@
       "status": "closed",
       "assessment": "Official Serco job page for requisition 313642 explicitly states the position has been filled (checked 20 Nov 2026). Previously indexed as Mechanical Test Engineer; live job page is unavailable and indexed content showed Calibration, Metrology & Test Instrumentation Technician. Closed independently of deadline; retain record for history.",
       "job_id": "313642"
+    },
+    {
+      "title": "Calibration, Metrology and Test Instrumentation Technician",
+      "employer": "Serco",
+      "location": "ESTEC, Noordwijk",
+      "posted": "2026-11-16",
+      "closing_date": null,
+      "url": "https://apply-now.serco.com/job/Noordwijk-Calibration,-Metrology-and-Test-Instrumentation-Technician-2201-AZ/1377620857/",
+      "job_id": "1377620857",
+      "categories": [
+        "test",
+        "metrology",
+        "calibration",
+        "instrumentation"
+      ],
+      "fit_score": 4,
+      "priority": "low",
+      "status": "active",
+      "first_seen": "2026-12-08T08:01:04+01:00",
+      "assessment": "Under-level technician role; five years specialist calibration experience and ISO 17025 required."
     }
   ]
 }
