@@ -1249,6 +1249,28 @@
       "status": "active",
       "first_seen": "2026-12-08T08:01:04+01:00",
       "assessment": "Strong thesis alignment in passive lunar thermal control and thermal modelling; spacecraft thermal professional experience and ESATAN-TMS are gaps. A1 appointment possible."
+    },
+    {
+      "title": "Optoelectronics Engineer",
+      "employer": "ESA",
+      "location": "ESTEC, Noordwijk",
+      "posted": "2026-12-04",
+      "closing_date": "2027-01-10",
+      "url": "https://jobs.esa.int/job/Noordwijk-Optoelectronics-Engineer/1463522333/",
+      "job_id": "21248",
+      "categories": [
+        "optoelectronics",
+        "optics",
+        "quantum communication",
+        "hardware development",
+        "verification",
+        "R&D"
+      ],
+      "fit_score": 3,
+      "priority": "low_stretch",
+      "status": "active",
+      "first_seen": "2026-12-10T08:02:54+01:00",
+      "assessment": "Direct ESA Mechanical Department role focused on quantum communications. Optical coursework and hardware testing offer limited overlap; specialist quantum/free-space optical communication design and testing experience is required. A2-A4, four years extendable to indefinite."
     }
   ]
 }
