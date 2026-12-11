@@ -1010,6 +1010,45 @@
       "status": "active",
       "first_seen": "2026-11-25T08:00:20+01:00",
       "assessment": "Senior/stretch: metallic space structures, engineering team coordination, structural safety and interfaces with FEM and AIT. Five years relevant structural experience required; industrial machine design and MSc are relevant but dedicated aerospace structures experience is limited. One-year deta-vast assignment."
+    },
+    {
+      "title": "Senior Project Manager",
+      "employer": "ISISPACE",
+      "location": "Delft, Netherlands",
+      "posted": null,
+      "closing_date": null,
+      "url": "https://careers.isispace.nl/o/senior-project-manager",
+      "job_id": null,
+      "categories": [
+        "project management",
+        "small satellites",
+        "hardware",
+        "leadership"
+      ],
+      "fit_score": 6,
+      "priority": "medium_high",
+      "status": "active",
+      "first_seen": "2026-12-11T16:00:00+01:00",
+      "assessment": "EUR 6038–6454 gross/month. Hardware project ownership is relevant; eight years of complex technical project management is a stretch."
+    },
+    {
+      "title": "Team Lead AOCS",
+      "employer": "ISISPACE",
+      "location": "Delft, Netherlands",
+      "posted": null,
+      "closing_date": null,
+      "url": "https://careers.isispace.nl/o/team-lead-aocs-1",
+      "job_id": null,
+      "categories": [
+        "AOCS",
+        "control engineering",
+        "team leadership"
+      ],
+      "fit_score": 4,
+      "priority": "low",
+      "status": "active",
+      "first_seen": "2026-12-11T16:00:00+01:00",
+      "assessment": "EUR 4809–5477 gross/month. Academic controls knowledge is relevant but direct spacecraft AOCS experience and four years of team leadership are required."
     }
   ]
 }

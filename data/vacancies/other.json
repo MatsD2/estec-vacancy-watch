@@ -741,6 +741,66 @@
       "status": "closed",
       "first_seen": "2026-12-04T12:56:32+01:00",
       "assessment": "Stretch: industrial engineering and ESA Academy PA training relevant; five years dedicated QA and aerospace quality systems are significant gaps."
+    },
+    {
+      "title": "PA/QA Manager",
+      "employer": "cosine",
+      "location": "Sassenheim, Netherlands",
+      "posted": null,
+      "closing_date": null,
+      "url": "https://cosine.jobs.personio.com/job/2897829",
+      "job_id": "2897829",
+      "categories": [
+        "product assurance",
+        "quality assurance",
+        "management",
+        "ECSS"
+      ],
+      "fit_score": 5.5,
+      "priority": "medium",
+      "status": "active",
+      "first_seen": "2026-12-11T16:00:00+01:00",
+      "assessment": "Relevant company and PA interest, but requires seven years of PA/QA or similar high-reliability experience and strong ECSS Q-series knowledge."
+    },
+    {
+      "title": "Systems Engineer Opto Mechatronics",
+      "employer": "TNO",
+      "location": "Delft, Netherlands",
+      "posted": null,
+      "closing_date": "2027-01-03",
+      "url": "https://www.tno.nl/nl/werken-bij-tno/vacatures/2026/12/systems-engineer-opto-mechatronics-delft/",
+      "job_id": "1689",
+      "categories": [
+        "opto-mechatronics",
+        "precision engineering",
+        "systems engineering",
+        "technical leadership"
+      ],
+      "fit_score": 8,
+      "priority": "high",
+      "status": "active",
+      "first_seen": "2026-12-11T16:00:00+01:00",
+      "assessment": "EUR 5650–7250 gross/month plus holiday pay, 13th month and flexible budget. Excellent academic match in optics, control and precision engineering; five years of relevant high-tech design experience required. Dutch posting confirms 2027 deadline."
+    },
+    {
+      "title": "Project Manager - Space Products",
+      "employer": "S&T",
+      "location": "Delft, Netherlands",
+      "posted": null,
+      "closing_date": null,
+      "url": "https://www.stcorp.nl/jobs/project-manager-space-products-987",
+      "job_id": "987",
+      "categories": [
+        "project management",
+        "space hardware",
+        "systems engineering",
+        "product development"
+      ],
+      "fit_score": 7.5,
+      "priority": "high",
+      "status": "active",
+      "first_seen": "2026-12-11T16:00:00+01:00",
+      "assessment": "EUR 4500–6000 gross/month. Strong transfer from industrial hardware project delivery; prior space experience is not the only qualifying route. Salary may be below target."
     }
   ]
 }

@@ -574,6 +574,44 @@
       "status": "active",
       "first_seen": "2026-12-10T17:59:16+01:00",
       "assessment": "Relevant ESTEC verification role with requirements traceability, test coordination and hardware/software AIV. Industrial engineering and academic space project experience transfer well; DOORS/Polarion and formal system verification experience are gaps. EU security clearance eligibility required."
+    },
+    {
+      "title": "Business Applications Engineer - Space Solutions",
+      "employer": "Telespazio BeNeLux",
+      "location": "Noordwijk, Netherlands",
+      "posted": null,
+      "closing_date": null,
+      "url": "https://telespazio-be.breezy.hr/p/abd0d2e4892001-business-applications-engineer-space-solutions",
+      "job_id": null,
+      "categories": [
+        "project management",
+        "space applications",
+        "stakeholder management"
+      ],
+      "fit_score": 5.5,
+      "priority": "medium",
+      "status": "active",
+      "first_seen": "2026-12-11T16:00:00+01:00",
+      "assessment": "Project coordination and engineering background are transferable; satellite communications and business applications experience are gaps."
+    },
+    {
+      "title": "G2G SETA - Navigation Systems Engineer",
+      "employer": "Telespazio BeNeLux",
+      "location": "Noordwijk, Netherlands",
+      "posted": null,
+      "closing_date": null,
+      "url": "https://telespazio-be.breezy.hr/p/ecc3ef9da9ca01-g2g-seta-navigation-systems-engineer",
+      "job_id": null,
+      "categories": [
+        "systems engineering",
+        "GNSS",
+        "Galileo"
+      ],
+      "fit_score": 3.5,
+      "priority": "low",
+      "status": "active",
+      "first_seen": "2026-12-11T16:00:00+01:00",
+      "assessment": "ESTEC contractor role requiring a solid GNSS systems engineering background."
     }
   ]
 }

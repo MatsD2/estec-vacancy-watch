@@ -207,6 +207,26 @@
       "status": "expired",
       "first_seen": "2026-11-07T12:56:49+01:00",
       "assessment": "Direct ESTEC laboratory role coordinating calibration and maintenance of mainly electrical equipment, temperature/humidity sensors and reference standards. Valuable ESTEC exposure but technician/calibration focus is below MSc mechanical engineering design ambitions."
+    },
+    {
+      "title": "Quality Assurance Engineer",
+      "employer": "SSC Space",
+      "location": "Noordwijk ESTEC, Netherlands",
+      "posted": null,
+      "closing_date": "2027-01-15",
+      "url": "https://sscspace.com/career/job-opportunities/78de7af4-d36d-45cf-bc74-498332b40287/",
+      "job_id": null,
+      "categories": [
+        "quality assurance",
+        "AIT",
+        "ECSS",
+        "verification"
+      ],
+      "fit_score": 5.5,
+      "priority": "medium",
+      "status": "active",
+      "first_seen": "2026-12-11T16:00:00+01:00",
+      "assessment": "One-year extendable assignment, satellite-level QA and testing. Mandatory two years of space-industry QA experience is a major gap."
     }
   ]
 }

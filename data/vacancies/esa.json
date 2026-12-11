@@ -248,12 +248,12 @@
       "job_id": "20252"
     },
     {
-      "title": "Secure Connectivity 5G NTN End-to-End System and Validation Lead Engineer",
+      "title": "5G System Engineer",
       "employer": "ESA",
       "location": "ESTEC, Noordwijk",
-      "posted": "2026-08-21",
-      "closing_date": "2026-09-11",
-      "url": "https://jobs.esa.int/job/Noordwijk-Secure-Connectivity-5G-NTN-End-to-End-System-and-Validation-Lead-Engineer/1428607633/",
+      "posted": "2026-12-07",
+      "closing_date": "2027-01-03",
+      "url": "https://jobs.esa.int/job/Noordwijk-5G-System-Engineer/1428607633/",
       "categories": [
         "systems engineering",
         "validation",
@@ -262,9 +262,10 @@
       ],
       "fit_score": 3.5,
       "priority": "low",
-      "status": "expired",
+      "status": "active",
       "first_seen": "2026-09-09T17:59:00+02:00",
-      "assessment": "Direct ESA validation role but highly specialized in 5G NTN."
+      "assessment": "Reposted 7 December 2026 under same requisition; specialist satellite telecommunications and 5G NTN role.",
+      "job_id": "20845"
     },
     {
       "title": "Thermal Analysis and Verification Engineer",
@@ -1150,7 +1151,7 @@
       "location": "ESTEC, Noordwijk, Netherlands",
       "job_id": "21221",
       "posted": "2026-11-26",
-      "closing_date": "2026-12-17",
+      "closing_date": "2027-01-03",
       "url": "https://jobs.esa.int/job/Noordwijk-Lead-User-Terminal-Engineer/1460751133/",
       "categories": [
         "systems engineering",
@@ -1271,6 +1272,63 @@
       "status": "active",
       "first_seen": "2026-12-10T08:02:54+01:00",
       "assessment": "Direct ESA Mechanical Department role focused on quantum communications. Optical coursework and hardware testing offer limited overlap; specialist quantum/free-space optical communication design and testing experience is required. A2-A4, four years extendable to indefinite."
+    },
+    {
+      "title": "Ground Segment Product Engineer (2 posts)",
+      "employer": "ESA",
+      "location": "Noordwijk, Netherlands",
+      "posted": "2026-11-28",
+      "closing_date": "2026-12-12",
+      "url": "https://jobs.esa.int/job/noordwijk-ground-segment-product-engineer-%282-posts%29/1384915633",
+      "job_id": "20482",
+      "categories": [
+        "systems engineering",
+        "product development",
+        "telecommunications"
+      ],
+      "fit_score": 5.5,
+      "priority": "medium",
+      "status": "active",
+      "first_seen": "2026-12-11T16:00:00+01:00",
+      "assessment": "Industrial product development and technical project coordination fit; satellite ground segment domain experience is a significant gap."
+    },
+    {
+      "title": "TT&C Engineer",
+      "employer": "ESA",
+      "location": "Noordwijk, Netherlands",
+      "posted": "2026-11-30",
+      "closing_date": "2026-12-31",
+      "url": "https://jobs.esa.int/job/noordwijk-tt%26c-engineer/1375226433",
+      "job_id": "20410",
+      "categories": [
+        "telecommunications",
+        "RF",
+        "verification"
+      ],
+      "fit_score": 3,
+      "priority": "low",
+      "status": "active",
+      "first_seen": "2026-12-11T16:00:00+01:00",
+      "assessment": "Direct ESTEC role but requires specialised RF/telecommunications degree and experience."
+    },
+    {
+      "title": "Software Product Assurance Engineer",
+      "employer": "ESA",
+      "location": "Noordwijk, Netherlands",
+      "posted": "2026-12-04",
+      "closing_date": "2027-01-10",
+      "url": "https://jobs.esa.int/job/noordwijk-software-product-assurance-engineer/1463532733",
+      "job_id": "21241",
+      "categories": [
+        "product assurance",
+        "software",
+        "ECSS"
+      ],
+      "fit_score": 4,
+      "priority": "low",
+      "status": "active",
+      "first_seen": "2026-12-11T16:00:00+01:00",
+      "assessment": "ESA PA interest and academic PA exposure fit broadly; professional software assurance expertise is missing."
     }
   ]
 }
