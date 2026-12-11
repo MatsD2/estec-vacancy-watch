@@ -260,7 +260,7 @@
       ],
       "fit_score": 6.5,
       "priority": "medium_high_secondary",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-09-14T07:58:30+02:00",
       "assessment": "Relevant technical project-management route with possible CubeSat mission ownership."
     },
@@ -951,12 +951,12 @@
       "assessment": "Good stretch from industrial machine development and MSc space-related work; requires five years complex technical systems experience including project management. Dedicated spacecraft project experience is preferred."
     },
     {
-      "title": "Systems Engineering Team Lead",
+      "title": "Team Lead Systems Engineering",
       "employer": "ISISPACE",
       "location": "Delft, Netherlands",
       "posted": null,
       "closing_date": null,
-      "url": "https://careers.isispace.nl/o/systems-engineering-team-lead",
+      "url": "https://careers.isispace.nl/o/team-lead-systems-engineering",
       "job_id": null,
       "categories": [
         "systems engineering",
