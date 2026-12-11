@@ -17,7 +17,7 @@
       ],
       "fit_score": 7.5,
       "priority": "high",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-09-09T17:59:00+02:00",
       "assessment": "Strong broad spacecraft-systems route; prior dedicated spacecraft systems experience remains the main stretch."
     },
@@ -221,7 +221,7 @@
       ],
       "fit_score": 2.5,
       "priority": "low",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-09-14T17:51:35+02:00",
       "assessment": "Included for high recall; primarily AI/ML and data engineering."
     },
@@ -371,7 +371,7 @@
       "title": "Space Solar Array & Generator Engineer",
       "employer": "Telespazio Belgium",
       "location": "Noordwijk-Binnen, NL (ESTEC)",
-      "status": "active",
+      "status": "closed",
       "closing_date": "ASAP",
       "url": "https://telespazio-be.breezy.hr/p/61085a4d22e901-space-solar-array-generator-engineer",
       "categories": [
@@ -416,7 +416,7 @@
       "url": "https://telespazio-be.breezy.hr/p/393a3189436d01-dependability-and-safety-support-engineer",
       "posted": null,
       "closing_date": "ASAP",
-      "status": "active",
+      "status": "closed",
       "categories": [
         "RAMS",
         "dependability",
@@ -475,7 +475,7 @@
       ],
       "fit_score": 6,
       "priority": "medium",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-10-12T17:56:52+02:00",
       "assessment": "Direct ESTEC PA&S assignment with strong manufacturing/integration/test review and ECSS overlap and attractive contractor benefits. Significant senior stretch: mandatory 10 years in space sector including 5 years in PA/QA; not equivalent to general mechanical experience. Advertises two positions, deadline 26 October 2026."
     },
@@ -504,7 +504,7 @@
       "location": "ESTEC, Noordwijk",
       "url": "https://telespazio-be.breezy.hr/p/5a87cd1b6d7c01-aocs-systems-and-pointing-support-engineer",
       "closing_date": "ASAP",
-      "status": "active",
+      "status": "closed",
       "fit_score": 6.5,
       "priority": "stretch",
       "first_seen": "2026-10-15T12:58:13+02:00",

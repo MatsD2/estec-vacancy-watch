@@ -75,7 +75,7 @@
       ],
       "fit_score": 4.5,
       "priority": "medium_low",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-10-08T12:58:53+02:00",
       "assessment": "Direct onsite ESTEC RF/microwave laboratory management and hardware qualification/testing exposure. Technical lab leadership and automation fit partially, but specialised RF payload and microwave test expertise, NEN3140 and laboratory management make this a substantial stretch."
     },
@@ -95,7 +95,7 @@
       ],
       "fit_score": 5,
       "priority": "secondary",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-10-10T07:59:36+02:00",
       "assessment": "ESTEC-facing ESA configuration, documentation and review-data control; three years dedicated configuration-management experience required. January 2027 start, placement may be Harwell."
     },
@@ -114,7 +114,7 @@
       ],
       "fit_score": 5.5,
       "priority": "secondary",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-10-10T07:59:36+02:00",
       "assessment": "ESA project planning, schedule control and risk analysis at ESTEC or Harwell. Requires advanced Primavera and schedule-risk skills. Expected January 2027 start."
     },
@@ -135,7 +135,7 @@
       ],
       "fit_score": 5.5,
       "priority": "secondary",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-10-10T08:00:24+02:00",
       "assessment": "Direct ESTEC work supporting ECSS/ESA standardisation, working groups and training. ESA Academy PA/standards exposure is relevant, but 8 years space-sector experience and fluent French are substantial barriers. January 2027 expected start."
     },
@@ -161,7 +161,7 @@
       "location": "Sassenheim, Netherlands",
       "job_id": "2784635",
       "url": "https://www.cosine.eu/vacancy/operations-manager-2784635/",
-      "status": "active",
+      "status": "closed",
       "closing_date": null,
       "categories": [
         "engineering management"
@@ -203,7 +203,7 @@
         "systems engineering"
       ],
       "fit_score": 4.5,
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-10-12T17:56:52+02:00",
       "assessment": "ESTEC-related engineering position."
     },
@@ -213,7 +213,7 @@
       "location": "Sassenheim, Netherlands",
       "job_id": "2617240",
       "url": "https://www.cosine.eu/vacancy/cleanroom-operation-coordinator-2617240/",
-      "status": "active",
+      "status": "closed",
       "posted": null,
       "closing_date": null,
       "categories": [
@@ -254,7 +254,7 @@
       "location": "ESA/ESTEC, Noordwijk, Netherlands",
       "job_id": "JN-032026-75236",
       "url": "https://www.akkodis.com/en-nl/careers/jobs/microwave-engineer-noordwijk-/a93b7907-7078-b2fb-dfab-e0b433aa86a2",
-      "status": "active",
+      "status": "closed",
       "posted": null,
       "closing_date": null,
       "categories": [
@@ -276,7 +276,7 @@
       "location": "Sassenheim, Netherlands",
       "job_id": "2795828",
       "url": "https://www.cosine.eu/vacancy/electronics-avionics-engineer-senior-2795828/",
-      "status": "active",
+      "status": "closed",
       "posted": null,
       "closing_date": null,
       "categories": [
@@ -314,7 +314,7 @@
       ],
       "fit_score": 8.5,
       "priority": "high_secondary",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-10-14T12:57:24+02:00",
       "assessment": "Exceptionally strong technical match for TU Delft MSc Mechanical Engineering, Lunar Zebro thermal modelling and COMSOL/FEM, precision mechanism design and hands-on hardware. Designs and analyses thermo-mechanical spaceborne optical instruments from concept through assembly, integration and qualification. Sassenheim is near ESTEC but this is cosine employment, not an on-site ESA/ESTEC placement. Space instrument heritage is the main stretch; salary unspecified on official vacancy and should be checked against ~€70k threshold."
     },
@@ -325,7 +325,7 @@
       "url": "https://www.akkodis.com/en-nl/careers/jobs/configuration-and-data-management-specialist-noordwijk/3c268fdc-780c-9b30-8fb7-974b7e107179",
       "job_id": "JN-092026-81625",
       "closing_date": null,
-      "status": "active",
+      "status": "closed",
       "categories": [
         "configuration management",
         "project support"
@@ -357,7 +357,7 @@
       ],
       "fit_score": 8.5,
       "priority": "high",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-10-16T07:57:54+02:00",
       "assessment": "Direct onsite ESA/ESTEC position coordinating ESA Academy orbital CubeSat, ISS and Space Rider projects across design, PDR/CDR/FAR, AIT, launch and operations. Strong MSc engineering/project ownership and TU Delft Lunar Zebro plus ESA Academy experience fit; offers unusually good ESA network and a project-management transition. Requires 4+ years relevant experience and significant formal PM/stakeholder coordination. Vacancy is labelled temporary: confirm contract length, actual project placement and compensation before applying."
     },
@@ -385,7 +385,7 @@
       ],
       "fit_score": 8,
       "priority": "high",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-10-16T12:57:06+02:00",
       "assessment": "Direct onsite ESA/ESTEC role managing ESA Academy non-orbital projects across laboratories, parabolic flights, sounding rockets and balloons; coordinates university teams, ESA engineers, technical reviews, test campaigns and risk/quality. Strong match to MSc Mechanical Engineering, project ownership and ESA Academy exposure; slightly more education/event coordination than orbital role. Requires 4+ years relevant experience and PM skills. Advertised temporary; verify duration, compensation and assignment before applying."
     },
@@ -525,7 +525,7 @@
       ],
       "fit_score": 5.8,
       "priority": "medium_low_secondary",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-10-28T07:56:11+01:00",
       "assessment": "Previously untracked S&T official senior optical systems engineering opportunity in Delft. Leads multidisciplinary development of precision optical systems, telescopes, photonic instrumentation and space-related products, with integration and verification responsibility. Mechanical/optomechanical education and hands-on hardware project experience relevant, but explicitly requires 10+ years as systems engineer and specialised optics background, making this a senior stretch. Not direct ESTEC; salary unlisted."
     },
@@ -613,7 +613,7 @@
       "job_id": "JN-102026-83914",
       "posted": "2026-10-30",
       "closing_date": "2026-11-23",
-      "status": "active",
+      "status": "closed",
       "categories": [
         "electromechanical engineering",
         "test facilities",
@@ -637,7 +637,7 @@
       "job_id": "640",
       "posted": null,
       "closing_date": null,
-      "status": "active",
+      "status": "closed",
       "categories": [
         "space solar arrays",
         "photovoltaic engineering",
@@ -671,7 +671,7 @@
       ],
       "fit_score": 3.9,
       "priority": "low",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-10-31T07:59:42+01:00",
       "assessment": "New separate mid-level electronics requisition 2869040, distinct from existing Senior Electronics/Avionics Engineer 2795828. Develop power/control/mixed-signal electronics for optical space payloads; includes supplier management and environmental verification. MSc electronics and proven electronic hardware design experience required. Outside core mechanical/thermal expertise and no direct ESTEC placement."
     },
@@ -738,7 +738,7 @@
       ],
       "fit_score": 6.5,
       "priority": "medium",
-      "status": "active",
+      "status": "closed",
       "first_seen": "2026-12-04T12:56:32+01:00",
       "assessment": "Stretch: industrial engineering and ESA Academy PA training relevant; five years dedicated QA and aerospace quality systems are significant gaps."
     }
