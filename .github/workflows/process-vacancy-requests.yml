@@ -4,20 +4,38 @@ on:
   push:
     paths:
       - 'data/requests/*.json'
+      - '.github/workflows/process-vacancy-requests.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
 
 permissions:
   contents: write
 
+# Each run processes the entire request queue. A newer pending run can
+# replace an older pending run without dropping any request files.
+concurrency:
+  group: process-vacancy-requests-main
+  cancel-in-progress: false
+
 jobs:
   apply:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 0
-      - name: Apply requests
+      - name: Apply requests and push with retry
+        shell: bash
         run: |
+          set -euo pipefail
+
+          git config user.name "estec-vacancy-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          apply_requests() {
           node <<'NODE'
           const fs=require('fs'), path=require('path');
           const allowed=new Set(['esa.json','telespazio.json','atg.json','starion.json','ssc.json','he-space.json','terma-serco.json','ets-axient.json','secondary.json','other.json']);
@@ -58,12 +76,39 @@ jobs:
             fs.unlinkSync(rp);
           }
           NODE
-      - name: Commit
-        run: |
-          git config user.name "estec-vacancy-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/vacancies/ data/requests/
-          if ! git diff --cached --quiet; then
+          }
+
+          # Rebuild changes from the current remote state after every
+          # rejected push, rather than rebasing stale database edits.
+          for attempt in 1 2 3 4 5; do
+            echo "Processing attempt ${attempt}/5"
+            git fetch --no-tags origin main
+            git reset --hard origin/main
+
+            apply_requests
+
+            # The requests directory may not exist when the queue is empty.
+            git add -A -- data/vacancies/
+            if [[ -d data/requests ]] || [[ -n "$(git ls-files -- data/requests/)" ]]; then
+              git add -A -- data/requests/
+            fi
+
+            if git diff --cached --quiet; then
+              echo "No pending vacancy changes."
+              exit 0
+            fi
+
             git commit -m "Process vacancy update requests"
-            git push origin HEAD:main
-          fi
+            if git push origin HEAD:main; then
+              echo "Vacancy requests successfully processed."
+              exit 0
+            fi
+
+            if [[ "$attempt" -lt 5 ]]; then
+              echo "Push failed; refreshing main and retrying."
+              sleep "$((attempt * 3))"
+            fi
+          done
+
+          echo "::error::Could not push after five attempts. Unprocessed request files remain on main for a later run."
+          exit 1
