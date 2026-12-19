@@ -1374,6 +1374,27 @@
       "status": "active",
       "first_seen": "2026-12-16T12:59:00+01:00",
       "assessment": "Direct ESA A2-A4 Mechanical Department role. Manufacturing and materials overlap, but specialist PCB technology and materials engineering degree requirements are substantial gaps."
+    },
+    {
+      "title": "Galileo Lead Payload Engineer",
+      "employer": "ESA",
+      "location": "ESTEC, Noordwijk, Netherlands",
+      "job_id": "21283",
+      "posted": "2026-12-19",
+      "closing_date": "2027-01-09",
+      "url": "https://jobs.esa.int/job/Noordwijk-Galileo-Lead-Payload-Engineer/1467891833/",
+      "categories": [
+        "systems engineering",
+        "payload development",
+        "AIT",
+        "verification",
+        "technical leadership"
+      ],
+      "fit_score": 4,
+      "priority": "medium_low",
+      "status": "active",
+      "first_seen": "2026-12-19T17:57:09+01:00",
+      "assessment": "Direct ESA stretch role coordinating payload hardware development and verification. Explicit electrical engineering degree and three years navigation experience are substantial mismatches."
     }
   ]
 }
