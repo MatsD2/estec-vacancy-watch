@@ -822,6 +822,28 @@
       "status": "active",
       "first_seen": "2026-12-19T17:57:09+01:00",
       "assessment": "Hands-on spacecraft propulsion development, integration and qualification. Mechanical MSc and industrial hardware development are relevant; five years spacecraft development and end-to-end environmental qualification are significant stretch requirements. Delft onsite; initial 12-month contract."
+    },
+    {
+      "title": "Project Manager - Space Propulsion",
+      "employer": "Dawn Aerospace",
+      "location": "Delft, Netherlands",
+      "posted": null,
+      "closing_date": null,
+      "url": "https://apply.workable.com/dawnaerospace/j/E408CD1307",
+      "job_id": "E408CD1307",
+      "categories": [
+        "project management",
+        "space hardware",
+        "propulsion",
+        "manufacturing",
+        "integration",
+        "verification"
+      ],
+      "fit_score": 8,
+      "priority": "high_secondary",
+      "status": "active",
+      "first_seen": "2026-12-22T08:04:18+01:00",
+      "assessment": "Strong overlap with industrial hardware project delivery and multidisciplinary engineering; high-value spacecraft project management experience is a stretch."
     }
   ]
 }
