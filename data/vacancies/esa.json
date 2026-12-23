@@ -1416,6 +1416,27 @@
       "status": "active",
       "first_seen": "2026-12-22T08:04:18+01:00",
       "assessment": "Direct ESTEC lead role with hardware development and verification overlap; specialist radar altimetry and signal processing are major gaps."
+    },
+    {
+      "title": "ERS-EO IOD/IOV Project Manager",
+      "employer": "ESA",
+      "location": "ESTEC, Noordwijk",
+      "posted": "2026-12-18",
+      "closing_date": "2027-01-15",
+      "url": "https://jobs.esa.int/job/Noordwijk-ERS-EO-IODIOV-Project-Manager/1467627933/",
+      "job_id": "21279",
+      "categories": [
+        "project management",
+        "systems engineering",
+        "small satellites",
+        "integration",
+        "verification"
+      ],
+      "fit_score": 7,
+      "priority": "high_radar",
+      "status": "active",
+      "first_seen": "2026-12-23T18:02:08+01:00",
+      "assessment": "Senior/stretch direct ESA role; industrial project leadership transfers well, but end-to-end spacecraft project and ESA procurement experience are gaps."
     }
   ]
 }
