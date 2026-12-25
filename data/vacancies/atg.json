@@ -587,7 +587,7 @@
       "employer": "ATG Europe",
       "location": "ESTEC, Noordwijk",
       "posted": null,
-      "closing_date": "2026-12-02",
+      "closing_date": "2026-12-28",
       "url": "https://jobs.atg-europe.com/o/sentinel-system-engineer-post-launch-support",
       "categories": [
         "systems engineering",
@@ -599,8 +599,8 @@
       ],
       "fit_score": 5.5,
       "priority": "medium_low",
-      "status": "expired",
-      "assessment": "ESA ESTEC Sentinel post-launch engineering and anomaly coordination; strong general engineering background but mandatory 10 years satellite operations/development and 3 years space systems coordination make this a substantial senior/stretch role. Official ATG listing now uses the Post Launch Support title and canonical URL."
+      "status": "active",
+      "assessment": "ESA ESTEC Sentinel post-launch engineering and anomaly coordination; strong general engineering background but mandatory 10 years satellite operations/development and 3 years space systems coordination make this a substantial senior/stretch role. Official ATG listing now uses the Post Launch Support title and canonical URL. Official application deadline extended to 28 December 2026."
     },
     {
       "title": "Electronic/Calibration Technician",
