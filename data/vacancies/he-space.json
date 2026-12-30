@@ -171,6 +171,27 @@
       "status": "expired",
       "first_seen": "2026-10-31T07:59:42+01:00",
       "assessment": "Direct ESTEC environmental Test Centre engineering: improve and develop TVAC/vibration/acoustic/shock/EMC test facilities, support calibration, maintenance and spacecraft test campaigns. MSc and >=4 years relevant experience required; strong transferable mechanical/test-facility experience but explicit space environmental-test experience is a gap. Temporary contract; official detailed page states last apply 15 November 2026 (overview lists 16 November). Distinct HE Space requisition 26190, not ATG or Akkodis."
+    },
+    {
+      "title": "Antenna Engineer [26196]",
+      "employer": "HE Space",
+      "location": "ESA/ESTEC, Noordwijk, Netherlands",
+      "posted": null,
+      "closing_date": "2027-01-05",
+      "url": "https://www.hespace.com/vacancies/antenna-engineer-26196",
+      "job_id": "26196",
+      "categories": [
+        "antenna engineering",
+        "RF",
+        "verification",
+        "space hardware",
+        "thermal and mechanical constraints"
+      ],
+      "fit_score": 4,
+      "priority": "low_radar",
+      "status": "active",
+      "first_seen": "2026-12-30T16:34:23+01:00",
+      "assessment": "Direct ESTEC antenna hardware development and testing touches mechanical and thermal constraints, but four years specialised RF/antenna engineering and electromagnetic theory are substantial gaps."
     }
   ]
 }
