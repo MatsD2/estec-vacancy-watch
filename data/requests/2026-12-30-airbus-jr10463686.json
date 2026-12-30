@@ -1,0 +1,25 @@
+{
+  "shard": "secondary.json",
+  "vacancy": {
+    "title": "Mechanical Engineer",
+    "employer": "Airbus Netherlands",
+    "location": "Leiden, Netherlands",
+    "posted": null,
+    "closing_date": null,
+    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Leiden/Mechanical-Engineer_JR10463686-1",
+    "job_id": "JR10463686",
+    "categories": [
+      "mechanical engineering",
+      "structural analysis",
+      "FEM",
+      "solar arrays",
+      "verification",
+      "space hardware"
+    ],
+    "fit_score": 7.5,
+    "priority": "high_secondary",
+    "status": "active",
+    "first_seen": "2026-12-30T16:32:00+01:00",
+    "assessment": "New distinct solar array mechanical analysis and verification role. Mechanical MSc, COMSOL, design, dynamics and practical engineering fit; mandatory three years FEMAP and NASTRAN experience is a significant gap. Fixed-term full-time; official posting surfaced late December."
+  }
+}
