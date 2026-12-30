@@ -1,0 +1,24 @@
+{
+  "shard": "he-space.json",
+  "vacancy": {
+    "title": "Antenna Engineer [26196]",
+    "employer": "HE Space",
+    "location": "ESA/ESTEC, Noordwijk, Netherlands",
+    "posted": null,
+    "closing_date": "2027-01-05",
+    "url": "https://www.hespace.com/vacancies/antenna-engineer-26196",
+    "job_id": "26196",
+    "categories": [
+      "antenna engineering",
+      "RF",
+      "verification",
+      "space hardware",
+      "thermal and mechanical constraints"
+    ],
+    "fit_score": 4,
+    "priority": "low_radar",
+    "status": "active",
+    "first_seen": "2026-12-30T16:34:23+01:00",
+    "assessment": "Direct ESTEC antenna hardware development and testing touches mechanical and thermal constraints, but four years specialised RF/antenna engineering and electromagnetic theory are substantial gaps."
+  }
+}
