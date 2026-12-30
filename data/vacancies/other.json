@@ -887,6 +887,28 @@
       "status": "active",
       "first_seen": "2026-12-30T16:32:00+01:00",
       "assessment": "QA plans, inspection, NCRs, corrective actions, manufacturing and supplier quality. Technical degree and manufacturing background relevant; three years dedicated QA and audit experience are gaps. Advertised gross pay EUR 4,122–6,342 per month."
+    },
+    {
+      "title": "QA Engineer - Automated Ply Placement (APP)",
+      "employer": "Airborne Composites Automation",
+      "location": "The Hague, Netherlands",
+      "posted": null,
+      "closing_date": null,
+      "url": "https://careers.airborne.com/o/qa-engineer-automated-ply-placement-app",
+      "job_id": null,
+      "categories": [
+        "mechatronics",
+        "automation",
+        "PLC",
+        "robotics",
+        "testing",
+        "composite production"
+      ],
+      "fit_score": 7.5,
+      "priority": "high_secondary",
+      "status": "active",
+      "first_seen": "2026-12-30T16:32:00+01:00",
+      "assessment": "Excellent overlap with Siemens PLCs, Python, cutters, robotics, conveyors and industrial systems testing. Software test automation and formal regression infrastructure are the main skills gap. Aerospace and composites automation; not a direct space engineering role."
     }
   ]
 }
