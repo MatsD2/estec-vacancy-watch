@@ -1,0 +1,24 @@
+{
+  "shard": "other.json",
+  "vacancy": {
+    "title": "Quality Assurance Engineer",
+    "employer": "Airborne Aerospace",
+    "location": "The Hague, Netherlands",
+    "posted": null,
+    "closing_date": null,
+    "url": "https://careers.airborne.com/o/quality-assurance",
+    "job_id": null,
+    "categories": [
+      "QA",
+      "PA",
+      "manufacturing",
+      "aerospace composites",
+      "AS9100"
+    ],
+    "fit_score": 7,
+    "priority": "high_secondary",
+    "status": "active",
+    "first_seen": "2026-12-30T16:32:00+01:00",
+    "assessment": "QA plans, inspection, NCRs, corrective actions, manufacturing and supplier quality. Technical degree and manufacturing background relevant; three years dedicated QA and audit experience are gaps. Advertised gross pay EUR 4,122–6,342 per month."
+  }
+}
