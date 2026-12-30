@@ -1072,6 +1072,28 @@
       "status": "active",
       "first_seen": "2026-12-17T08:05:00+01:00",
       "assessment": "Strong match for MSc Mechanical Engineering and industrial assembly-machine project experience, connecting engineering, procurement and production. Leads industrialisation and production ramp-up for low-volume space hardware (5–500 units/year); proven serial production ramp-up experience is a stretch, since one-off projects are explicitly excluded. Fixed-term, full-time; not a direct ESTEC role."
+    },
+    {
+      "title": "Mechanical Engineer",
+      "employer": "Airbus Netherlands",
+      "location": "Leiden, Netherlands",
+      "posted": null,
+      "closing_date": null,
+      "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Leiden/Mechanical-Engineer_JR10463686-1",
+      "job_id": "JR10463686",
+      "categories": [
+        "mechanical engineering",
+        "structural analysis",
+        "FEM",
+        "solar arrays",
+        "verification",
+        "space hardware"
+      ],
+      "fit_score": 7.5,
+      "priority": "high_secondary",
+      "status": "active",
+      "first_seen": "2026-12-30T16:32:00+01:00",
+      "assessment": "New distinct solar array mechanical analysis and verification role. Mechanical MSc, COMSOL, design, dynamics and practical engineering fit; mandatory three years FEMAP and NASTRAN experience is a significant gap. Fixed-term full-time; official posting surfaced late December."
     }
   ]
 }
