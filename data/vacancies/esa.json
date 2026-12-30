@@ -1460,6 +1460,27 @@
       "status": "active",
       "first_seen": "2026-12-24T08:00:25+01:00",
       "assessment": "Senior/stretch direct ESA role. Industrial hardware development and technical leadership transfer well; spacecraft integration, commissioning and ESA procurement experience are gaps."
+    },
+    {
+      "title": "System and Operations Manager",
+      "employer": "ESA",
+      "location": "ESTEC, Noordwijk, Netherlands",
+      "posted": "2026-12-18",
+      "closing_date": "2027-01-15",
+      "url": "https://jobs.esa.int/job/noordwijk-system-and-operations-manager/1467791333",
+      "job_id": "21275",
+      "categories": [
+        "systems engineering",
+        "operations",
+        "verification",
+        "satellite integration",
+        "technical management"
+      ],
+      "fit_score": 5,
+      "priority": "medium_low",
+      "status": "active",
+      "first_seen": "2026-12-30T16:32:00+01:00",
+      "assessment": "Direct ESA technical management of MetOp-SG system requirements, spacecraft/instrument interfaces, assembly, testing and operations. Strong project delivery overlap but extensive EO mission and in-orbit commissioning experience is a major stretch."
     }
   ]
 }
