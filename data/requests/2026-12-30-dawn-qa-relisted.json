@@ -1,0 +1,24 @@
+{
+  "shard": "other.json",
+  "vacancy": {
+    "title": "Quality Assurance Engineer - Delft",
+    "employer": "Dawn Aerospace",
+    "location": "Delft, Netherlands",
+    "posted": null,
+    "closing_date": null,
+    "url": "https://apply.workable.com/dawnaerospace/j/C3A6E8A0F4",
+    "job_id": "C3A6E8A0F4",
+    "categories": [
+      "PA/QA",
+      "manufacturing",
+      "safety",
+      "propulsion"
+    ],
+    "fit_score": 6.5,
+    "priority": "medium",
+    "status": "active",
+    "first_seen": "2026-12-04T12:56:32+01:00",
+    "assessment": "Re-listed on employer Workable board after former Greenhouse posting closed. Industrial engineering and ESA Academy PA training relevant; five years dedicated QA and regulated aerospace quality systems are significant gaps.",
+    "previous_url": "https://job-boards.anz.greenhouse.io/dawnaerospace/jobs/4008648201"
+  }
+}
